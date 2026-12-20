@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "LTEE Project"
+abstract: "Variant calling on LTEE E. coli samples"
+type: software
+authors:
+  - given-names: "Mufid"
+    family-names: "Farhan Muhana"
+    email: "mufidfmuhana@gmail.com"
+    orcid: "https://orcid.org/0009-0006-8110-1162"
+repository-code: "https://github.com/mufidfarhan/ltee-project"
+license: MIT
+version: 0.1.0
+date-released: "2026-12-18"
